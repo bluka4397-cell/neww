@@ -1,0 +1,202 @@
+*{
+    font-family: sans-serif;
+}
+
+.headern1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+.OurTeam{
+    color: gray;
+    display: flex;
+    flex-direction: rows;
+}
+.header2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 500px 0 500px;
+}
+
+.hog{
+    padding-left: 600px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.logog{
+    color: gray;
+}
+.bodyy{
+    padding-left: 450px;
+    display: flex;
+    gap: 150px;
+    flex-direction: row;
+    width: 900px;
+}
+.homeg{
+    display: flex;
+    color: black;
+    text-decoration: none;
+}
+.text{
+    padding-top: 100px;
+    width: 300px;
+    font-size: 30px;
+}
+.btn12{ 
+    background-color: black;
+    color: white;
+    width: 240px;
+    padding:  20px;
+    border: none;
+    border-radius: 15px;
+}
+.gallery{
+    text-decoration: none;
+    color: black;
+}
+.fp{
+    border-radius: 15px 0px 0px 15px;
+}
+.photos{
+    display: flex;
+    flex-direction: column;
+    
+}
+.ourbarbers{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    display: flex;
+    font-size: 30px;
+    gap: 20px;
+    flex-direction: column;
+    margin-top: -5px ;
+    margin-left: 300px;
+    width: 1000px;
+    background-color: #9D9570;
+}
+.BOOKONLINE{
+    background-image: url(asset/ls.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center ;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    display: flex;
+    font-size: 20px;
+    gap: 20px;
+    flex-direction: column;
+    margin-top: -5px ;
+    margin-left: 300px;
+    width: 1005px;
+    height: 500px;
+    background-color: #9D9570;
+    
+}
+.pp{
+    margin-left: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 490px;
+    text-align: start;
+}
+.st{
+    width: 700px;
+}
+.btns{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.BookOnline{
+    display: flex;
+    background-color: transparent;
+    outline: none;
+    border-radius: 10px;
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.ViewPricing{
+    display: flex;
+    background-color: transparent;
+    outline: none;
+    border-radius: 10px;
+    border: 1px solid black;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 600;
+
+}
+.pngg{
+    width: 300px;
+    border-radius: 15px;
+}
+.footer{
+    width: 1200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 650px;
+    margin-left: 201px;
+}
+.name{
+    width: 300px;
+    height: 25px;
+}
+.email{
+    width: 315px;
+    height: 25px;
+}
+.text{
+    width: 310px;
+    height: 35px;
+    border-radius: 15px;
+    border: none;
+    background-color: #ffffff;
+}
+.npng{
+    width: 602.4px;
+    height: 500px;
+}
+.fc{
+    color: white;
+    text-align: center;
+    justify-content: center;
+    background-color: #292D33;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 420px;
+    padding: 40px;
+}
+.but{
+    width: 310px;
+    height: 35px;
+    border-radius: 15px;
+    border: none;
+    background-color: #9D9570;
+
+}
